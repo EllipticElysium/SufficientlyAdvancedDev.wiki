@@ -15,3 +15,6 @@ The two simplest methods for versioning would be:
  2) This method solves the database size issue, however adds a lot of overhead for each request, as it would require stepping through each change to find the final result. (this could perhaps be mitigated by using event sourceing strategies. However, it seems overkill for the problem being solved)
 
 ### Real Solution
+The problem is very similar to the one's faced by Git (as described [here](https://www.youtube.com/watch?v=lG90LZotrpo)) so we can use the same method to solve our problems with versioning, that git uses to track changes.
+
+
