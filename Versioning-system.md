@@ -1,7 +1,7 @@
 ### Overview
-The conceptual data structure of blogs will be:
-one blog -> many chapters
-one chapter -> many pages
+The conceptual data structure of blogs will be:  
+one blog -> many chapters  
+one chapter -> many pages  
 
 Every blog will be have a m.m.p version number attached, and users must be able to see the history of each blog, and be able to easily view each of the versions. A diff tool to see what's changed between each version will be added in future, but is not required for initial release.
 
