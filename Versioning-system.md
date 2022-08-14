@@ -15,6 +15,10 @@ The two simplest methods for versioning would be:
  2) This method solves the database size issue, however adds a lot of overhead for each request, as it would require stepping through each change to find the final result. (this could perhaps be mitigated by using event sourceing strategies. However, it seems overkill for the problem being solved)
 
 ### Real Solution
-The problem is very similar to the one's faced by Git (as described [here](https://www.youtube.com/watch?v=lG90LZotrpo)) so we can use the same method to solve our problems with versioning, that git uses to track changes.
+The problem is very similar to the ones faced by Git (as described [here](https://www.youtube.com/watch?v=lG90LZotrpo)) so we can use the same method to solve our problems with versioning, that git uses to track it's changes.
 
+storing the data in the blow ERD will allow us for updating a single page, and only needing to store the new version of the page changed, and a new set of links (a tree).
 
+![image](https://user-images.githubusercontent.com/67951653/184541350-b6c48b65-fee3-4cf8-a62f-f02971be3be4.png)
+
+This method solves both the computational and sotrage overhead, and will be able to scale as more blogs are added and eddited.
