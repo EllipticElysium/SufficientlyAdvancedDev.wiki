@@ -16,6 +16,7 @@ There will be lots of methods for sign up / log in, basic email/password + lots 
 
 Facebook will not be an authentication option.
 
-We will offer a "remember me" functionality that will store a cookie on the user's browser, this is exempt from cookie notice rerquirements so we will not need a cookie banner.
-
 All authentication will be handled by [NextAuth](https://next-auth.js.org/getting-started/introduction) using ssr
+
+
+We will offer a "remember me" functionality that will store a cookie on the user's browser, this is exempt from cookie notice rerquirements so we will not need a cookie banner.
